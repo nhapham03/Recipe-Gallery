@@ -1,6 +1,8 @@
 # Recipe Gallery
 
 A simple React application that displays a curated collection of recipes using static data and list rendering. Built with Vite.
+<img width="1356" height="964" alt="image" src="https://github.com/user-attachments/assets/4a488f8d-30a1-4404-989e-a0440087c60a" />
+
 
 ## Project Overview
 
